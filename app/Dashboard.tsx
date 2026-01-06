@@ -14,7 +14,7 @@ export default function Dashboard() {
     const [search, setSearch] = useState("");
     const [ratingFilter, setRatingFilter] = useState<string>("all");
 
-    const API_BASE = typeof window !== 'undefined' ? `https://fynd-ai-assignment-0y2z.onrender.com/` : '';
+    const API_BASE = 'https://fynd-ai-assignment-0y2z.onrender.com';
 
     const fetchReviews = async () => {
         try {
